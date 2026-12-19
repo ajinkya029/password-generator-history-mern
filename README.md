@@ -121,7 +121,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Password-Generator-History.git
+git clone https://github.com/ajinkya029/password-generator-history-mern.git
 ```
 
 ### 2. Navigate to the Project Directory
